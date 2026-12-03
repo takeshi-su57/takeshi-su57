@@ -1,62 +1,53 @@
-
 # Takeshi Suzuki
 
 ### Human judgment. Machine execution. Continuous feedback.
 
-I'm a software engineer and product builder. I turn ideas into working products by combining AI agents, disciplined engineering, and end-to-end ownership.
+I build AI-native products from idea to production. I own the architecture, decisions and delivery; agents accelerate the work.
 
-## My Engineering Control Room
+## Engineering Control Room
 
 ```mermaid
-flowchart TD
-    H["HUMAN CONTROL PLANE<br/>Goals · Architecture · Judgment"]
-    H --> A["AI EXECUTION LAYER<br/>Design · Code · Test · Review · Document"]
-    A --> N["CODEBASE NERVOUS SYSTEM<br/>Types · Tests · CI/CD · Logs · Metrics"]
-    N --> P["PRODUCTION"]
-    P --> F["LEARN & IMPROVE<br/>Product · Prompts · Agents · Tooling"]
-    F -.-> H
+flowchart LR
+    H("Human judgment<br/>Goals · Architecture") --> A("AI agents<br/>Design · Build")
+    A --> Q("Quality gates<br/>Tests · CI/CD")
+    Q --> P("Production<br/>Ship · Observe")
+    P -. Learn and improve .-> H
 
-    style H fill:#172554,stroke:#60a5fa,color:#ffffff
-    style A fill:#1e293b,stroke:#94a3b8,color:#ffffff
-    style N fill:#1e293b,stroke:#22d3ee,color:#ffffff
-    style P fill:#052e16,stroke:#4ade80,color:#ffffff
-    style F fill:#2e1065,stroke:#a78bfa,color:#ffffff
+    classDef human fill:#172554,stroke:#58a6ff,color:#ffffff
+    classDef agent fill:#21262d,stroke:#8b949e,color:#ffffff
+    classDef quality fill:#083344,stroke:#22d3ee,color:#ffffff
+    classDef production fill:#052e16,stroke:#3fb950,color:#ffffff
+    class H human
+    class A agent
+    class Q quality
+    class P production
 ```
 
-I don't just automate development. I engineer the development process itself.
+## Selected builds
 
-## Selected Builds
-
-| Project | What I built | Engineering evidence |
-| :--- | :--- | :--- |
-| **LuckyPlan** · [Backend](https://github.com/takeshi-su57/lucky-plan-be) · [Frontend](https://github.com/takeshi-su57/lucky-plan-fe) | Distributed quantitative research and trading infrastructure | 8 documented chain IDs, 3 perpetual protocol families, distributed evaluator workers |
-| **[Resume Operator](https://github.com/takeshi-su57/resume-operator)** | AI-native document automation with human-in-the-loop workflows | 344 documented tests, 4 LLM provider options, shared CLI and desktop engine |
-
-## Operating Principles
-
-- **Define:** One measurable goal. An explicit "not now" list.
-- **Delegate:** Agents handle execution. I own the decisions.
-- **Verify:** Fast feedback. Automated checks. Evidence over assumptions.
-- **Own:** Discovery → Architecture → Build → Deploy → Iterate.
-- **Compound:** Every build improves the product and the system that builds it.
-
-**My engineering playbook:** [AI_ENGINEERING.md](https://github.com/takeshi-su57/resume-operator/blob/main/AI_ENGINEERING.md) · [AGENTS.md](https://github.com/takeshi-su57/lucky-plan-be/blob/v3/AGENTS.md)
-
-<details>
-<summary>Technology stack</summary>
-
-| Layer | Technologies |
+| Project | Engineering evidence |
 | :--- | :--- |
-| Frontend | TypeScript · React · Next.js |
-| Backend | Node.js · NestJS · Python · FastAPI |
-| Data | PostgreSQL · Redis · GraphQL |
-| Infrastructure | Docker · Kubernetes · CI/CD |
-| AI Engineering | LLM Agents · LangGraph · Tool Calling |
-| Desktop | Rust · Tauri |
+| **LuckyPlan** · [Backend](https://github.com/takeshi-su57/lucky-plan-be) · [Frontend](https://github.com/takeshi-su57/lucky-plan-fe) | Quantitative research infrastructure · 3 perpetual protocol families · 4 service modes · distributed simulation workers |
+| **[Resume Operator](https://github.com/takeshi-su57/resume-operator)** | Human-controlled AI document automation · shared CLI and desktop engine · multi-provider LLM orchestration |
 
-</details>
+[Explore the LuckyPlan application](https://lucky-plan-fe.vercel.app)
 
----
+<!-- Once the real product recording is committed at assets/luckyplan-demo.gif,
+replace the application link above with this linked demo:
+<p align="center">
+  <a href="https://lucky-plan-fe.vercel.app"><img src="assets/luckyplan-demo.gif" width="640" alt="LuckyPlan dashboard running a distributed simulation"></a>
+</p>
+-->
+
+## How I build
+
+One measurable goal. A clear not-now list. Small, verified changes. Full lifecycle ownership. Every build improves the product, the prompts and the tools.
+
+**Engineering playbook:** [Agent rules](https://github.com/takeshi-su57/lucky-plan-be/blob/v3/AGENTS.md) · [AI engineering framework](https://github.com/takeshi-su57/resume-operator/blob/main/AI_ENGINEERING.md)
+
+<!-- After publishing the standalone engineering-playbook repository, replace the previous line with:
+**[Engineering Playbook](https://github.com/takeshi-su57/engineering-playbook)** — My operating system for AI-native software development.
+-->
 
 <div align="center">
 
