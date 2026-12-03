@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f17"/><stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.18"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#ffffff" opacity="0.05"/>
+    </pattern>
+    <style>
+      .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+      .mono{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace}
+      .node{fill:#0b0f17;stroke-width:1.5}
+      .lbl{font-size:12px;font-weight:600;letter-spacing:1.5px;fill:#e5e7eb}
+      .blink{animation:b 1.6s steps(1) infinite}
+      @keyframes b{50%{opacity:0}}
+      .pulse{animation:p 4s ease-in-out infinite}
+      @keyframes p{0%,100%{opacity:.35}50%{opacity:.9}}
+    </style>
+  </defs>
+
+  <rect width="1000" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1000" height="300" rx="18" fill="url(#dots)"/>
+  <rect x="0.5" y="0.5" width="999" height="299" rx="18" fill="none" stroke="#1f2937"/>
+
+  <!-- left: identity -->
+  <text x="56" y="78" class="mono" font-size="13" fill="#22d3ee" letter-spacing="3">TAKESHI SUZUKI · PRODUCT ENGINEER</text>
+  <text x="56" y="140" class="sans" font-size="44" font-weight="700" fill="#f9fafb">I ship AI-native</text>
+  <text x="56" y="192" class="sans" font-size="44" font-weight="700" fill="url(#acc)">products, end to end.</text>
+  <text x="56" y="240" class="mono" font-size="14" fill="#9ca3af">
+    <tspan fill="#22d3ee">$</tspan> goal → agents → verify → ship → learn<tspan class="blink" fill="#22d3ee"> ▍</tspan>
+  </text>
+
+  <!-- right: feedback loop -->
+  <g transform="translate(800,150)">
+    <circle r="120" fill="url(#glow)"/>
+    <circle r="86" fill="none" stroke="#374151" stroke-width="1.5" stroke-dasharray="3 6"/>
+    <circle r="86" fill="none" stroke="url(#acc)" stroke-width="2" stroke-dasharray="60 480" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <text y="-4" text-anchor="middle" class="mono pulse" font-size="11" fill="#9ca3af" letter-spacing="2">SELF-</text>
+    <text y="12" text-anchor="middle" class="mono pulse" font-size="11" fill="#9ca3af" letter-spacing="2">IMPROVING</text>
+
+    <g transform="translate(0,-86)"><rect x="-44" y="-15" width="88" height="30" rx="15" class="node" stroke="#22d3ee"/><text y="4.5" text-anchor="middle" class="sans lbl">GOAL</text></g>
+    <g transform="translate(86,0)"><rect x="-44" y="-15" width="88" height="30" rx="15" class="node" stroke="#60a5fa"/><text y="4.5" text-anchor="middle" class="sans lbl">BUILD</text></g>
+    <g transform="translate(0,86)"><rect x="-44" y="-15" width="88" height="30" rx="15" class="node" stroke="#818cf8"/><text y="4.5" text-anchor="middle" class="sans lbl">VERIFY</text></g>
+    <g transform="translate(-86,0)"><rect x="-44" y="-15" width="88" height="30" rx="15" class="node" stroke="#a78bfa"/><text y="4.5" text-anchor="middle" class="sans lbl">SHIP</text></g>
+  </g>
+</svg>
