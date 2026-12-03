@@ -1,58 +1,32 @@
-# Takeshi Suzuki
-
-### Human judgment. Machine execution. Continuous feedback.
-
-I build AI-native products from idea to production. I own the architecture, decisions and delivery; agents accelerate the work.
-
-## Engineering Control Room
-
-```mermaid
-flowchart LR
-    H("Human judgment<br/>Goals · Architecture") --> A("AI agents<br/>Design · Build")
-    A --> Q("Quality gates<br/>Tests · CI/CD")
-    Q --> P("Production<br/>Ship · Observe")
-    P -. Learn and improve .-> H
-
-    classDef human fill:#172554,stroke:#58a6ff,color:#ffffff
-    classDef agent fill:#21262d,stroke:#8b949e,color:#ffffff
-    classDef quality fill:#083344,stroke:#22d3ee,color:#ffffff
-    classDef production fill:#052e16,stroke:#3fb950,color:#ffffff
-    class H human
-    class A agent
-    class Q quality
-    class P production
-```
-
-## Selected builds
-
-| Project | Engineering evidence |
-| :--- | :--- |
-| **LuckyPlan** · [Backend](https://github.com/takeshi-su57/lucky-plan-be) · [Frontend](https://github.com/takeshi-su57/lucky-plan-fe) | Quantitative research infrastructure · 3 perpetual protocol families · 4 service modes · distributed simulation workers |
-| **[Resume Operator](https://github.com/takeshi-su57/resume-operator)** | Human-controlled AI document automation · shared CLI and desktop engine · multi-provider LLM orchestration |
-
-[Explore the LuckyPlan application](https://lucky-plan-fe.vercel.app)
-
-<!-- Once the real product recording is committed at assets/luckyplan-demo.gif,
-replace the application link above with this linked demo:
 <p align="center">
-  <a href="https://lucky-plan-fe.vercel.app"><img src="assets/luckyplan-demo.gif" width="640" alt="LuckyPlan dashboard running a distributed simulation"></a>
+  <img src="assets/header.svg" width="100%" alt="Takeshi Suzuki — I ship AI-native products, end to end">
 </p>
--->
 
-## How I build
+<p align="center">
+  <a href="https://lucky-plan-fe.vercel.app"><img src="assets/card-luckyplan.svg" width="49%" alt="LuckyPlan"></a>
+  <a href="https://github.com/takeshi-su57/resume-operator"><img src="assets/card-resume-operator.svg" width="49%" alt="Resume Operator"></a>
+</p>
 
-One measurable goal. A clear not-now list. Small, verified changes. Full lifecycle ownership. Every build improves the product, the prompts and the tools.
+<p align="center">
+  <b>LuckyPlan</b> → <a href="https://lucky-plan-fe.vercel.app">live app</a> · <a href="https://github.com/takeshi-su57/lucky-plan-be">backend</a> · <a href="https://github.com/takeshi-su57/lucky-plan-fe">frontend</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <b>Resume Operator</b> → <a href="https://github.com/takeshi-su57/resume-operator">repo</a>
+</p>
 
-**Engineering playbook:** [Agent rules](https://github.com/takeshi-su57/lucky-plan-be/blob/v3/AGENTS.md) · [AI engineering framework](https://github.com/takeshi-su57/resume-operator/blob/main/AI_ENGINEERING.md)
+<br>
 
-<!-- After publishing the standalone engineering-playbook repository, replace the previous line with:
-**[Engineering Playbook](https://github.com/takeshi-su57/engineering-playbook)** — My operating system for AI-native software development.
--->
+<p align="center">
+  <sub>HOW I WORK</sub><br>
+  I own the goal, the architecture and the call. Agents do the volume.<br>
+  Tests and CI tell me in minutes when something breaks. Every build makes the next one faster.
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/takeshi-su57/lucky-plan-be/blob/v3/AGENTS.md"><img src="https://img.shields.io/badge/playbook-agent_rules-0b0f17?style=for-the-badge&labelColor=22d3ee&color=111827" alt="Agent rules"></a>
+  <a href="https://github.com/takeshi-su57/resume-operator/blob/main/AI_ENGINEERING.md"><img src="https://img.shields.io/badge/playbook-AI_engineering-0b0f17?style=for-the-badge&labelColor=a78bfa&color=111827" alt="AI engineering framework"></a>
+</p>
 
-**Learn fast. Build relentlessly. Improve continuously.**
-
-![](https://komarev.com/ghpvc/?username=takeshi-su57&color=blue)
-
-</div>
+<p align="center">
+  <sub>Learn fast · Build relentlessly · Improve continuously</sub><br>
+  <img src="https://komarev.com/ghpvc/?username=takeshi-su57&color=22d3ee&style=flat-square&label=visitors" alt="profile views">
+</p>
